@@ -79,7 +79,7 @@ export default function Portfolio() {
                   <span className="sr-only">GitHub</span>
                 </Button>
               </Link>
-              <Link href="https://www.linkedin.com/in/ananda-chanda/" target="_blank" rel="noopener noreferrer">
+              <Link href="https://www.linkedin.com/in/anandachanda/" target="_blank" rel="noopener noreferrer">
                 <Button
                   variant="ghost"
                   size="icon"
@@ -293,7 +293,7 @@ export default function Portfolio() {
               description="A scalable microservices-based financial platform built with secure REST APIs and modular architecture."
               tags={["Node.js", "Express.js", "MongoDB", "REST API"]}
               image={greenbacks}
-              demoUrl="#"
+              demoUrl="https://greenbacksmicroservices.com"
               repoUrl="https://github.com/ananda-chanda"
             />
 
@@ -302,7 +302,7 @@ export default function Portfolio() {
               description="An event and festival booking platform with online payments, responsive design, and seamless user experience."
               tags={["React.js", "Tailwind CSS", "JavaScript", "Razorpay"]}
               image={urban}
-              demoUrl="#"
+              demoUrl="https://urbantyohar.com"
               repoUrl="https://github.com/ananda-chanda"
             />
 
@@ -311,7 +311,7 @@ export default function Portfolio() {
               description="A social impact platform connecting donors, volunteers, and NGOs through a modern web application."
               tags={["React.js", "JavaScript", "CSS3", "REST API"]}
               image={swoichha}
-              demoUrl="#"
+              demoUrl="https://swoichha.com"
               repoUrl="https://github.com/ananda-chanda"
             />
 
