@@ -275,7 +275,7 @@ export default function Portfolio() {
               description="Enterprise documentation governance platform featuring AI-powered workflows, CMS management, role-based access control, secure authentication, and responsive dashboards."
               tags={["React.js", "Next.js", "Tailwind CSS", "Node.js", "MySQL"]}
               image={claimscope}
-              demoUrl="https://claimscopeconsulting.com"
+              demoUrl="http://staging.claimscopeconsulting.com/assessment"
               repoUrl="https://github.com/ananda-chanda"
             />
 
